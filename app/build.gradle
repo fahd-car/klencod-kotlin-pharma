@@ -45,5 +45,4 @@ android {
 
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
-    // kotlin-stdlib مضمّن تلقائياً من Kotlin Gradle Plugin
 }
